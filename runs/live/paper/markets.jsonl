@@ -12735,9 +12735,9 @@
 {"close_ns": 1795815475000000000, "result": "no", "settled_ns": 1795815535883579000, "status": "finalized", "ticker": "KXLIGUE1GAME-26NOV27STBPAR-PAR"}
 {"close_ns": 1795815475000000000, "result": "yes", "settled_ns": 1795815535883579000, "status": "finalized", "ticker": "KXLIGUE1GAME-26NOV27STBPAR-STB"}
 {"close_ns": 1795815475000000000, "result": "no", "settled_ns": 1795815535883579000, "status": "finalized", "ticker": "KXLIGUE1GAME-26NOV27STBPAR-TIE"}
-{"close_ns": 1796055300000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLIGUE1GAME-26NOV28ANGRCL-ANG"}
-{"close_ns": 1796055300000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLIGUE1GAME-26NOV28ANGRCL-RCL"}
-{"close_ns": 1796055300000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLIGUE1GAME-26NOV28ANGRCL-TIE"}
+{"close_ns": 1795889509000000000, "result": "no", "settled_ns": 1795889570871817000, "status": "finalized", "ticker": "KXLIGUE1GAME-26NOV28ANGRCL-ANG"}
+{"close_ns": 1795889509000000000, "result": "yes", "settled_ns": 1795889570871817000, "status": "finalized", "ticker": "KXLIGUE1GAME-26NOV28ANGRCL-RCL"}
+{"close_ns": 1795889509000000000, "result": "no", "settled_ns": 1795889570871817000, "status": "finalized", "ticker": "KXLIGUE1GAME-26NOV28ANGRCL-TIE"}
 {"close_ns": 1796067900000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLIGUE1GAME-26NOV28HACRCS-HAC"}
 {"close_ns": 1796067900000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLIGUE1GAME-26NOV28HACRCS-RCS"}
 {"close_ns": 1796067900000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLIGUE1GAME-26NOV28HACRCS-TIE"}

@@ -1,7 +1,7 @@
 {
- "utc": "2026-11-29T02:12:08+00:00",
+ "utc": "2026-11-29T03:05:53+00:00",
  "host": "event-pred-standby",
- "latest_producer_hour": "20261129T02",
+ "latest_producer_hour": "20261129T03",
  "latest_ledger_entry": "20261129T00",
  "ledger_entries": 1062
 }

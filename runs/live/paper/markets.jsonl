@@ -14291,9 +14291,9 @@
 {"close_ns": 1795843676000000000, "result": "no", "settled_ns": 1795843735914419000, "status": "finalized", "ticker": "KXMLSGAME-26NOV27RSLVAN-RSL"}
 {"close_ns": 1795843676000000000, "result": "no", "settled_ns": 1795843735914419000, "status": "finalized", "ticker": "KXMLSGAME-26NOV27RSLVAN-TIE"}
 {"close_ns": 1795843676000000000, "result": "yes", "settled_ns": 1795843735914419000, "status": "finalized", "ticker": "KXMLSGAME-26NOV27RSLVAN-VAN"}
-{"close_ns": 1796081400000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXMLSGAME-26NOV28CINNSH-CIN"}
-{"close_ns": 1796081400000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXMLSGAME-26NOV28CINNSH-NSH"}
-{"close_ns": 1796081400000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXMLSGAME-26NOV28CINNSH-TIE"}
+{"close_ns": 1795916522000000000, "result": "yes", "settled_ns": 1795916585905788000, "status": "finalized", "ticker": "KXMLSGAME-26NOV28CINNSH-CIN"}
+{"close_ns": 1795916522000000000, "result": "no", "settled_ns": 1795916585905788000, "status": "finalized", "ticker": "KXMLSGAME-26NOV28CINNSH-NSH"}
+{"close_ns": 1795916522000000000, "result": "no", "settled_ns": 1795916585905788000, "status": "finalized", "ticker": "KXMLSGAME-26NOV28CINNSH-TIE"}
 {"close_ns": 1795894878000000000, "result": "no", "settled_ns": 1795894940891869000, "status": "finalized", "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI"}
 {"close_ns": 1795894878000000000, "result": "yes", "settled_ns": 1795894940891869000, "status": "finalized", "ticker": "KXMLSGAME-26NOV28CLTCHI-CLT"}
 {"close_ns": 1795894878000000000, "result": "no", "settled_ns": 1795894940891869000, "status": "finalized", "ticker": "KXMLSGAME-26NOV28CLTCHI-TIE"}

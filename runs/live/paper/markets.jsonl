@@ -11980,9 +11980,9 @@
 {"close_ns": 1795972299000000000, "result": "yes", "settled_ns": 1795972360944670000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR"}
 {"close_ns": 1795972299000000000, "result": "no", "settled_ns": 1795972360944670000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV29DEPBAR-DEP"}
 {"close_ns": 1795972299000000000, "result": "no", "settled_ns": 1795972360944670000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV29DEPBAR-TIE"}
-{"close_ns": 1796146200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26NOV29RCCVIL-RCC"}
-{"close_ns": 1796146200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26NOV29RCCVIL-TIE"}
-{"close_ns": 1796146200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26NOV29RCCVIL-VIL"}
+{"close_ns": 1795980382000000000, "result": "no", "settled_ns": 1795980445915078000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV29RCCVIL-RCC"}
+{"close_ns": 1795980382000000000, "result": "no", "settled_ns": 1795980445915078000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV29RCCVIL-TIE"}
+{"close_ns": 1795980382000000000, "result": "yes", "settled_ns": 1795980445915078000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV29RCCVIL-VIL"}
 {"close_ns": 1796155200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26NOV29RSOSEV-RSO"}
 {"close_ns": 1796155200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26NOV29RSOSEV-SEV"}
 {"close_ns": 1796155200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26NOV29RSOSEV-TIE"}

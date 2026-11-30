@@ -4561,6 +4561,9 @@
 {"close_ns": 1797343200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXEPLGAME-26DEC13SUNNFO-NFO"}
 {"close_ns": 1797343200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXEPLGAME-26DEC13SUNNFO-SUN"}
 {"close_ns": 1797343200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXEPLGAME-26DEC13SUNNFO-TIE"}
+{"close_ns": 1797451200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXEPLGAME-26DEC14HULTOT-HUL"}
+{"close_ns": 1797451200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXEPLGAME-26DEC14HULTOT-TIE"}
+{"close_ns": 1797451200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXEPLGAME-26DEC14HULTOT-TOT"}
 {"close_ns": 1793557602000000000, "result": "yes", "settled_ns": 1793557663730893000, "status": "finalized", "ticker": "KXEPLGAME-26NOV01LFCARS-ARS"}
 {"close_ns": 1793557602000000000, "result": "no", "settled_ns": 1793557663730893000, "status": "finalized", "ticker": "KXEPLGAME-26NOV01LFCARS-LFC"}
 {"close_ns": 1793557602000000000, "result": "no", "settled_ns": 1793557663730893000, "status": "finalized", "ticker": "KXEPLGAME-26NOV01LFCARS-TIE"}
@@ -11887,6 +11890,9 @@
 {"close_ns": 1797355800000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26DEC13RSOGET-GET"}
 {"close_ns": 1797355800000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26DEC13RSOGET-RSO"}
 {"close_ns": 1797355800000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26DEC13RSOGET-TIE"}
+{"close_ns": 1797451200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26DEC14ESPRCC-ESP"}
+{"close_ns": 1797451200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26DEC14ESPRCC-RCC"}
+{"close_ns": 1797451200000000000, "result": "", "settled_ns": null, "status": "active", "ticker": "KXLALIGAGAME-26DEC14ESPRCC-TIE"}
 {"close_ns": 1793570332000000000, "result": "yes", "settled_ns": 1793570393585400000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV01ATHRSO-ATH"}
 {"close_ns": 1793570332000000000, "result": "no", "settled_ns": 1793570393585400000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV01ATHRSO-RSO"}
 {"close_ns": 1793570332000000000, "result": "no", "settled_ns": 1793570393585400000, "status": "finalized", "ticker": "KXLALIGAGAME-26NOV01ATHRSO-TIE"}

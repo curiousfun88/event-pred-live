@@ -2920,3 +2920,6 @@
 {"t": "2026-11-30T06:45:08+00:00", "host": "event-pred-standby", "msg": "keeper error", "error": "<HTTPError 502: 'Bad Gateway'>"}
 {"t": "2026-11-30T06:50:47+00:00", "host": "event-pred-standby", "msg": "keeper error", "error": "<HTTPError 502: 'Bad Gateway'>"}
 {"t": "2026-11-30T11:00:21+00:00", "host": "event-pred-standby", "msg": "keeper error", "error": "<HTTPError 502: 'Bad Gateway'>"}
+{"t": "2026-11-30T14:18:19+00:00", "host": "event-pred-standby", "msg": "keeper started", "sandbox": "event-pred-standby", "wait_for": null}
+{"t": "2026-11-30T14:18:19+00:00", "host": "event-pred-standby", "msg": "watchdog: producer not running; starting it"}
+{"t": "2026-11-30T14:18:19+00:00", "host": "event-pred-standby", "msg": "watchdog: paper trader not running; starting it"}
